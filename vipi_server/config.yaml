@@ -1,7 +1,8 @@
 name: "ViPi Server Rust"
-version: "3.1.2"
+version: "3.1.2-1"
 slug: "vipi_server"
 description: "Lightweight Vietnamese voice assistant server in Rust for ESP32-S3 ViPi speakers"
+url: "https://github.com/longhd2/vipi-ha"
 arch:
   - aarch64
   - amd64
@@ -10,18 +11,12 @@ homeassistant_api: true
 startup: services
 boot: auto
 init: false
-panel_icon: "mdi:microphone-message"
-webui: "http://[HOST]:[PORT:8190]"
-ports:
-  "3103/tcp": 3103
-  "8188/tcp": 8188
-  "8190/tcp": 8190
-  "8191/tcp": 8191
+webui: "http://[HOST]:[PORT:8290]"
 options:
-  ws_port: 3103
-  media_port: 8188
-  api_port: 8191
-  admin_port: 8190
+  ws_port: 3203
+  media_port: 8288
+  api_port: 8291
+  admin_port: 8290
   tts_provider: zalo_demo
   stt_provider: google
   ha_auto_connect: true

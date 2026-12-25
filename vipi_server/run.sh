@@ -10,10 +10,10 @@ export VIPI_WEB_DIR=/opt/vipi/web
 export VIPI_TIMERS_PATH=/data/runtime/timers.json
 export VIPI_LOG_PATH=/data/runtime/server.log
 
-export VIPI_WS_PORT="$(jq -r '.ws_port // 3103' "$OPTIONS_FILE")"
-export VIPI_MEDIA_PORT="$(jq -r '.media_port // 8188' "$OPTIONS_FILE")"
-export VIPI_API_PORT="$(jq -r '.api_port // 8191' "$OPTIONS_FILE")"
-export VIPI_ADMIN_PORT="$(jq -r '.admin_port // 8190' "$OPTIONS_FILE")"
+export VIPI_WS_PORT="$(jq -r '.ws_port // 3203' "$OPTIONS_FILE")"
+export VIPI_MEDIA_PORT="$(jq -r '.media_port // 8288' "$OPTIONS_FILE")"
+export VIPI_API_PORT="$(jq -r '.api_port // 8291' "$OPTIONS_FILE")"
+export VIPI_ADMIN_PORT="$(jq -r '.admin_port // 8290' "$OPTIONS_FILE")"
 
 HA_AUTO_CONNECT="$(jq -r '.ha_auto_connect // true' "$OPTIONS_FILE")"
 
